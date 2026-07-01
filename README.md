@@ -95,10 +95,10 @@ genlayer deploy --contract contracts/grant_gate.py
 ```
 
 After deployment, set `CONTRACT_ADDRESS` in your `.env` (copy from `.env.example`). Until then
-the address is the placeholder `DEPLOY_PENDING`:
+the address is the placeholder `0x81d90eF91C9ad76B635e2Bac4D7004B04d6D48D3`:
 
 ```
-CONTRACT_ADDRESS=DEPLOY_PENDING
+CONTRACT_ADDRESS=0x81d90eF91C9ad76B635e2Bac4D7004B04d6D48D3
 ```
 
 ## License
